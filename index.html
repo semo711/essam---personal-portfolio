@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESSAM – Frontend Engineer &amp; UI Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Essam Zayed Al-Shaari, Frontend Engineer &amp; UI Developer building modern, scalable, bilingual digital experiences with React, TypeScript, and thoughtful design systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ESSAM." />
+    <meta property="og:title" content="ESSAM – Frontend Engineer &amp; UI Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of Essam Zayed Al-Shaari, Frontend Engineer &amp; UI Developer building modern, scalable, bilingual digital experiences."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ESSAM – Frontend Engineer &amp; UI Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Essam Zayed Al-Shaari, Frontend Engineer &amp; UI Developer building modern, scalable, bilingual digital experiences."
+    />
+    <meta name="theme-color" content="#191D23" />
+    <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var storedTheme = localStorage.getItem('essam-theme') || 'system';
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolved =
+            storedTheme === 'dark' || (storedTheme === 'system' && prefersDark) ? 'dark' : 'light';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(resolved);
+          root.dataset.theme = resolved;
+
+          var path = window.location.pathname;
+          var storedLang = localStorage.getItem('essam-lang');
+          var lang = path.startsWith('/ar')
+            ? 'ar'
+            : path.startsWith('/en')
+              ? 'en'
+              : storedLang === 'ar'
+                ? 'ar'
+                : 'en';
+          root.lang = lang;
+          root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Essam Zayed Al-Shaari",
+        "alternateName": "ESSAM",
+        "jobTitle": "Frontend Engineer & UI Developer",
+        "description": "Frontend Engineer crafting modern, scalable, and intuitive digital experiences.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sana'a",
+          "addressCountry": "YE"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "International Emirates University"
+        },
+        "knowsLanguage": ["en", "ar"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

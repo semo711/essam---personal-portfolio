@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1285 >>
+stream
+BT
+/F1 18 Tf
+56 760 Td
+(ESSAM ZAYED AL-SHAARI) Tj
+/F1 11 Tf
+0 -22 Td
+(Frontend Engineer & UI Developer | Sanaa, Yemen | Arabic / English) Tj
+0 -18 Td
+( ) Tj
+0 -18 Td
+(PROFILE) Tj
+0 -18 Td
+(Frontend Engineer building modern, scalable, and intuitive web applications) Tj
+0 -18 Td
+(through clean architecture, reusable components, and thoughtful UI design.) Tj
+0 -18 Td
+( ) Tj
+0 -18 Td
+(EDUCATION) Tj
+0 -18 Td
+(2025 - Bachelors Degree in Management Information Systems) Tj
+0 -18 Td
+(International Emirates University) Tj
+0 -18 Td
+( ) Tj
+0 -18 Td
+(TECHNICAL SKILLS) Tj
+0 -18 Td
+(Frontend: HTML5, CSS3, JavaScript, TypeScript, React, Angular, Next.js) Tj
+0 -18 Td
+(UI & Styling: Tailwind CSS, shadcn/ui, PrimeNG, Material UI, Design Systems) Tj
+0 -18 Td
+(State Management: Zustand, Redux / NgRx, TanStack Query, RxJS) Tj
+0 -18 Td
+(Tools: Git, GitHub, VS Code, Figma, Vite, npm) Tj
+0 -18 Td
+(Additional: C#, SQL Server, Entity Framework, Laravel) Tj
+0 -18 Td
+( ) Tj
+0 -18 Td
+(SELECTED PROJECTS) Tj
+0 -18 Td
+(01. Alawaly Platform - Enterprise Business Management Platform) Tj
+0 -18 Td
+(02. BEST PLAYER - Media & Entertainment Application) Tj
+0 -18 Td
+(03. Lawyer Management System - Desktop Management Application) Tj
+0 -18 Td
+(04. ESSAM Portfolio - Bilingual Personal Website) Tj
+0 -18 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001578 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1648
+%%EOF

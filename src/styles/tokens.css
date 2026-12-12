@@ -1,0 +1,56 @@
+/* ESSAM Design System — Core Tokens */
+:root {
+  /* Extracted Brand Color Palette */
+  --palette-primary: #191D23;
+  --palette-accent: #57707A;
+  --palette-secondary: #7B919C;
+  --palette-surface: #989DAA;
+  --palette-muted: #C5BAC4;
+  --palette-background: #DEDCDC;
+
+  /* Typography Families */
+  --font-en-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-en-body: 'Inter', 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-ar-display: 'IBM Plex Sans Arabic', 'Alexandria', system-ui, sans-serif;
+  --font-ar-body: 'Alexandria', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --font-display: var(--font-en-display);
+  --font-body: var(--font-en-body);
+
+  /* Spacing & Layout */
+  --container-max: 78rem; /* 1248px */
+  --container-narrow: 56rem; /* 896px */
+  --header-height: 4.5rem; /* 72px */
+  --section-gap-sm: 4.5rem;
+  --section-gap-md: 6.5rem;
+  --section-gap-lg: 8.5rem;
+
+  /* Border Radius Scale */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  /* Motion Curves & Durations */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 220ms;
+  --duration-slow: 450ms;
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-sticky: 30;
+  --z-header: 40;
+  --z-progress: 50;
+  --z-overlay: 60;
+  --z-modal: 70;
+  --z-cursor: 80;
+}
+
+html[lang='ar'] {
+  --font-display: var(--font-ar-display);
+  --font-body: var(--font-ar-body);
+}

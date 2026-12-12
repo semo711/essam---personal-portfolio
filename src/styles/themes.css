@@ -1,0 +1,74 @@
+/* ESSAM Design System — Light & Dark Theme Tokens
+ * Derived from extracted palette:
+ * Primary:    #191D23
+ * Accent:     #57707A
+ * Secondary:  #7B919C
+ * Surface:    #989DAA
+ * Muted:      #C5BAC4
+ * Background: #DEDCDC
+ */
+
+:root,
+html.light {
+  color-scheme: light;
+  --bg-primary: var(--palette-background);        /* #DEDCDC */
+  --bg-secondary: #F2F1F1;
+  --surface-elevated: #D4D1D3;
+  --surface-subtle: var(--palette-muted);         /* #C5BAC4 */
+
+  --text-primary: var(--palette-primary);         /* #191D23 */
+  --text-secondary: #43555E;
+  --text-muted: #5B6973;
+
+  --accent-primary: var(--palette-accent);        /* #57707A */
+  --accent-secondary: var(--palette-secondary);   /* #7B919C */
+  --accent-muted: var(--palette-muted);           /* #C5BAC4 */
+  --accent-gold: var(--accent-primary);
+  --accent-hover: #445A63;
+  --accent-foreground: #F4F3F3;
+  --accent-tint: rgba(87, 112, 122, 0.12);
+
+  --border-subtle: #C6C4C7;
+  --border-strong: var(--palette-surface);        /* #989DAA */
+  --header-bg: rgba(222, 220, 220, 0.86);
+
+  --shadow-sm: 0 1px 2px rgba(25, 29, 35, 0.06);
+  --shadow-md: 0 14px 34px -14px rgba(25, 29, 35, 0.14);
+  --shadow-lg: 0 26px 64px -22px rgba(25, 29, 35, 0.22);
+  --grid-line: rgba(25, 29, 35, 0.055);
+
+  --status-success: #2F6F5E;
+  --status-error: #A63A43;
+}
+
+html.dark {
+  color-scheme: dark;
+  --bg-primary: var(--palette-primary);           /* #191D23 */
+  --bg-secondary: #21262E;
+  --surface-elevated: #2A313B;
+  --surface-subtle: #333C48;
+
+  --text-primary: var(--palette-background);      /* #DEDCDC */
+  --text-secondary: var(--palette-surface);       /* #989DAA */
+  --text-muted: #8496A1;
+
+  --accent-primary: var(--palette-secondary);     /* #7B919C */
+  --accent-secondary: var(--palette-accent);      /* #57707A */
+  --accent-muted: var(--palette-muted);           /* #C5BAC4 */
+  --accent-gold: var(--accent-primary);
+  --accent-hover: var(--palette-muted);           /* #C5BAC4 */
+  --accent-foreground: var(--palette-primary);    /* #191D23 */
+  --accent-tint: rgba(123, 145, 156, 0.14);
+
+  --border-subtle: #2F3743;
+  --border-strong: var(--palette-accent);         /* #57707A */
+  --header-bg: rgba(25, 29, 35, 0.86);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 16px 40px -16px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 30px 70px -24px rgba(0, 0, 0, 0.72);
+  --grid-line: rgba(222, 220, 220, 0.045);
+
+  --status-success: #5DA994;
+  --status-error: #D97A82;
+}

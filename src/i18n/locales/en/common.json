@@ -1,0 +1,228 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "experience": "Experience",
+    "contact": "Contact",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "skipToContent": "Skip to main content",
+    "commandPalette": "Command Palette"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "switchTheme": "Switch color theme"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ar": "العربية",
+    "switchToAr": "Switch language to Arabic",
+    "switchToEn": "Switch language to English"
+  },
+  "hero": {
+    "eyebrow": "Hello, I'm Essam.",
+    "heading": "Building Digital Experiences That Matter.",
+    "positioning": "Frontend Engineer crafting modern, scalable, and intuitive digital experiences.",
+    "description": "I transform complex ideas into elegant web applications through thoughtful interface design, reusable architecture, and performance-focused development.",
+    "primaryCta": "Explore My Work",
+    "secondaryCta": "Download CV",
+    "metaRole": "Frontend Engineer",
+    "metaLocation": "Sana'a, Yemen",
+    "metaLanguages": "Arabic / English",
+    "scrollCue": "Scroll to explore",
+    "architectureLabel": "Architectural Focus",
+    "architectureItems": {
+      "one": "Design Systems & Token Architecture",
+      "two": "Scalable React & TypeScript Frontends",
+      "three": "Bilingual RTL & LTR Interfaces"
+    },
+    "disciplineLabel": "Core Discipline",
+    "disciplineValue": "Frontend Engineering & UI Systems",
+    "educationLabel": "Academic Foundation",
+    "educationValue": "B.Sc. Management Information Systems · 2025"
+  },
+  "about": {
+    "eyebrow": "Profile",
+    "title": "A Little About Me.",
+    "subtitle": "Engineering precision paired with quiet visual restraint.",
+    "p1": "I'm a Frontend Engineer passionate about building modern, scalable, and user-friendly web applications.",
+    "p2": "My work focuses on transforming complex business requirements into intuitive digital experiences through clean architecture, reusable components, and thoughtful interface design.",
+    "p3": "I enjoy exploring frontend technologies, improving development workflows, and creating interfaces that balance aesthetics, usability, and performance.",
+    "readMore": "More About Me",
+    "educationTitle": "Education",
+    "degree": "Bachelor's Degree in Management Information Systems",
+    "university": "International Emirates University",
+    "graduationYearLabel": "Graduation Year",
+    "graduationYear": "2025",
+    "locationTitle": "Location & Languages",
+    "locationValue": "Sana'a, Yemen",
+    "languagesValue": "Arabic (Native) · English (Professional)",
+    "philosophyTitle": "Engineering Philosophy",
+    "philosophyItems": {
+      "clarityTitle": "Clarity Over Complexity",
+      "clarityBody": "Complex operational workflows deserve calm, structured interfaces where every element earns its place.",
+      "systemsTitle": "Systems Over One-Offs",
+      "systemsBody": "Reusable tokens, typed primitives, and consistent layout rhythms keep applications coherent as they grow.",
+      "craftTitle": "Native Bilingual Craft",
+      "craftBody": "Arabic and English experiences should each feel intentional—with tailored typography and logical spatial layout."
+    },
+    "interestsTitle": "Engineering Interests",
+    "interests": [
+      "Component Architecture & Design Systems",
+      "Enterprise Workflow & Dashboard UX",
+      "Bilingual RTL/LTR Interface Engineering",
+      "Frontend Performance & Web Accessibility",
+      "Developer Experience & Maintainable TypeScript"
+    ],
+    "highlightsTitle": "Career Highlights",
+    "highlights": [
+      "Graduated with a Bachelor's Degree in Management Information Systems (2025) from International Emirates University.",
+      "Designed and engineered enterprise web workflows, media discovery interfaces, desktop legal management systems, and bilingual design systems.",
+      "Bridges frontend engineering with foundational knowledge of SQL Server, C#, Entity Framework, and Laravel API integration."
+    ]
+  },
+  "skills": {
+    "eyebrow": "Technical Stack",
+    "title": "Technologies & Craft.",
+    "subtitle": "Tools, frameworks, and architectural foundations used to build reliable modern interfaces.",
+    "viewAll": "Explore Full Stack",
+    "filterAll": "All Categories",
+    "totalCountLabel": "{{count}} Technologies"
+  },
+  "projects": {
+    "eyebrow": "Selected Work",
+    "title": "Featured Projects.",
+    "subtitle": "A curated collection of enterprise platforms, media experiences, desktop applications, and personal engineering work.",
+    "viewAll": "View All Projects",
+    "viewDetails": "View Details",
+    "allCategories": "All",
+    "categories": {
+      "enterprise": "Enterprise",
+      "media": "Media",
+      "desktop": "Desktop",
+      "web": "Personal Web"
+    },
+    "caseStudy": {
+      "backToProjects": "Back to Projects",
+      "overview": "Project Overview",
+      "problemAndGoals": "Problem & Goals",
+      "problemHeading": "The Challenge",
+      "goalsHeading": "Project Objectives",
+      "myRole": "My Role",
+      "architecture": "Architecture Overview",
+      "techStack": "Technology Stack",
+      "keyFeatures": "Key Features",
+      "challengesAndSolutions": "Challenges & Solutions",
+      "challengeLabel": "Challenge",
+      "solutionLabel": "Solution",
+      "visualShowcase": "Visual Preview",
+      "relatedProjects": "Related Projects",
+      "availability": "Project Availability",
+      "openLightbox": "Inspect image",
+      "closeLightbox": "Close image preview",
+      "livePreview": "Live Preview",
+      "sourceCode": "Source Code",
+      "notPublished": "Not publicly published"
+    }
+  },
+  "experience": {
+    "eyebrow": "Journey",
+    "title": "Experience & Education.",
+    "subtitle": "Verified academic and engineering milestones.",
+    "viewFull": "View Full Timeline",
+    "educationBadge": "Education",
+    "experienceBadge": "Experience",
+    "configurableNotice": "Note on Record Configuration"
+  },
+  "capabilities": {
+    "eyebrow": "Capabilities",
+    "title": "What I Do.",
+    "subtitle": "Focused frontend engineering services uniting visual discipline with maintainable architecture."
+  },
+  "contact": {
+    "eyebrow": "Get in Touch",
+    "headlineLine1": "Have an Idea?",
+    "headlineLine2": "Let's Build Something Meaningful.",
+    "supporting": "I'm always interested in discussing meaningful projects, creative ideas, and opportunities to build better digital experiences.",
+    "ctaButton": "Start a Conversation",
+    "channelsTitle": "Direct Channels",
+    "formTitle": "Send a Message",
+    "fields": {
+      "name": "Full Name",
+      "namePlaceholder": "Your name",
+      "email": "Email Address",
+      "emailPlaceholder": "you@example.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "Project inquiry, role opportunity, or collaboration",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your project, goals, or timeline..."
+    },
+    "validation": {
+      "nameRequired": "Please enter your name (at least 2 characters).",
+      "emailInvalid": "Please enter a valid email address.",
+      "subjectRequired": "Please include a short subject (at least 3 characters).",
+      "messageRequired": "Please write a message of at least 12 characters."
+    },
+    "submit": "Send Message",
+    "submitting": "Sending...",
+    "copyMessage": "Copy Message to Clipboard",
+    "copied": "Copied to clipboard",
+    "status": {
+      "sentTitle": "Message sent successfully",
+      "sentBody": "Thank you for reaching out. Your message has been forwarded through the configured contact endpoint.",
+      "notConfiguredTitle": "Static Contact Service Not Yet Configured",
+      "notConfiguredBody": "Because this portfolio is hosted as a static site without a backend, live form delivery requires configuring VITE_CONTACT_ENDPOINT (e.g. Formspree or Web3Forms). Your validated message is ready below to copy or send directly once an email address is configured.",
+      "errorTitle": "Unable to submit right now",
+      "errorBody": "The configured contact endpoint did not accept the request. You can copy your message below and send it directly."
+    },
+    "notConfiguredChannel": "Configurable channel"
+  },
+  "command": {
+    "placeholder": "Type a command or search pages...",
+    "empty": "No matching commands found.",
+    "navigationGroup": "Navigation",
+    "actionsGroup": "Quick Actions",
+    "themeLight": "Switch to Light Theme",
+    "themeDark": "Switch to Dark Theme",
+    "themeSystem": "Use System Theme",
+    "switchLang": "Switch to العربية (Arabic)",
+    "downloadCv": "Download CV (English PDF)",
+    "hint": "Press ESC to close"
+  },
+  "footer": {
+    "tagline": "Frontend Engineer crafting modern, scalable, and bilingual digital experiences.",
+    "navigation": "Navigation",
+    "connect": "Connect",
+    "preferences": "Preferences",
+    "rights": "© {{year}} Essam Zayed Al-Shaari. All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist or may have moved to another address.",
+    "backHome": "Return Home",
+    "viewProjects": "Browse Projects"
+  },
+  "seo": {
+    "homeTitle": "ESSAM – Frontend Engineer & UI Developer Portfolio",
+    "homeDescription": "Portfolio of Essam Zayed Al-Shaari, Frontend Engineer & UI Developer crafting modern, scalable, and intuitive bilingual web applications.",
+    "aboutTitle": "About – ESSAM | Frontend Engineer",
+    "aboutDescription": "Learn about Essam Zayed Al-Shaari, his engineering philosophy, Management Information Systems degree, and frontend craft.",
+    "projectsTitle": "Projects – ESSAM | Selected Frontend & Software Work",
+    "projectsDescription": "Explore selected projects including Alawaly Platform, BEST PLAYER, Lawyer Management System, and the ESSAM Portfolio.",
+    "skillsTitle": "Technical Skills – ESSAM | Frontend Engineering Stack",
+    "skillsDescription": "Frontend development, UI design systems, state management, tooling, and supporting backend/desktop knowledge.",
+    "experienceTitle": "Experience & Education – ESSAM",
+    "experienceDescription": "Verified academic and frontend engineering timeline of Essam Zayed Al-Shaari.",
+    "contactTitle": "Contact – ESSAM | Let's Build Something Meaningful",
+    "contactDescription": "Reach out to Essam Zayed Al-Shaari regarding frontend engineering roles, design systems, and web application projects.",
+    "notFoundTitle": "404 Not Found – ESSAM"
+  }
+}
